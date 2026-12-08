@@ -1,30 +1,33 @@
 # Andrea Ronconi — GT0u Labs
 
-### Technical Support · Infrastructure · Linux · Proxmox · Docker · Monitoring
+### Multilingual Technical Support (IT/ES/EN) · Infrastructure · Linux · Docker · Monitoring
 
 ![Linux](https://img.shields.io/badge/Linux-Ubuntu_|_Arch_|_Kali-2bbc8a?style=for-the-badge&logo=linux&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-Loki_&_Promtail-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Location](https://img.shields.io/badge/Bucharest-Open_to_Ticino_&_Italy-white?style=for-the-badge&logo=googlemaps&logoColor=red)
+![Location](https://img.shields.io/badge/Bucharest-Remote_EU_|_Ticino_|_Italy-white?style=for-the-badge&logo=googlemaps&logoColor=red)
 
 ---
 
 ## About
 
 Self-taught technical profile focused on **Linux systems, virtualization,
-containers, monitoring and infrastructure troubleshooting**.
+containers, monitoring and infrastructure troubleshooting**, with native
+**Italian and Spanish** for multilingual support roles.
 
 I learn by building systems, breaking them, reading logs and documenting how I
 fixed them.
 
-Built and operated a two-node homelab using **Ubuntu Server, Proxmox VE, Docker,
-Grafana, Loki, Promtail and Uptime Kuma**.
+Built and operated a two-node homelab (2025–2026) using **Ubuntu Server, Proxmox VE,
+Docker, Grafana, Loki, Promtail and Uptime Kuma**.
 
-**Currently targeting:** Junior Technical Support · NOC · Infrastructure ·
-System Administration, with an active move toward Defensive Security / SOC.
+**Currently targeting:** Junior Technical Support (multilingual) · NOC ·
+Infrastructure · System Administration, with an active move toward
+Defensive Security / SOC.
 
-🇮🇹 Italian citizen · Based in Bucharest · Open to relocation to **Ticino & Italy**
+🇮🇹 Italian citizen (EU) · Based in Bucharest · Open to **remote work in the EU**
+and relocation to **Ticino & Italy**
 
 **Languages:** Italian (native) · Spanish (native) · Romanian (fluent) ·
 English (B2) · German (A1)
@@ -78,13 +81,13 @@ resource problems and log-driven troubleshooting.
 
 ## 🔐 Security
 
-Hands-on training across **HTB Academy, HTB Labs and TryHackMe**, focused on:
+Self-directed defensive security training on **HTB Academy, HTB Labs and TryHackMe**:
 
 `Alert triage` · `Log analysis` · `Phishing analysis` · `Traffic analysis` ·
 `Networking` · `IAM` · `Web security fundamentals`
 
-64 modules, rooms and machines completed, documented with notes on what each
-one covered.
+Every module is documented with notes on what it actually covered (64 completed
+so far).
 
 → [Security learning log](https://github.com/gt0u-labs/security-learning-log)
 
